@@ -1,0 +1,1 @@
+Sandstone Outcrop
