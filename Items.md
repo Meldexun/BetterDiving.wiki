@@ -1,1 +1,1 @@
-* Diving Mask
+* [Diving Mask](https://github.com/Meldexun/BetterDiving/wiki/Diving-Mask)
