@@ -14,3 +14,15 @@ Armor
 
 Ingriedients
 * [Titanium](https://github.com/Meldexun/BetterDiving/wiki/Titanium)
+* [Copper Ore](https://github.com/Meldexun/BetterDiving/wiki/Copper-Ore)
+* [Silver Ore](https://github.com/Meldexun/BetterDiving/wiki/Silver-Ore)
+* [Lead](https://github.com/Meldexun/BetterDiving/wiki/Lead)
+* [Gold](https://github.com/Meldexun/BetterDiving/wiki/Gold)
+* [Titanium Ingot](https://github.com/Meldexun/BetterDiving/wiki/Titanium-Ingot)
+* [Wiring Kit](https://github.com/Meldexun/BetterDiving/wiki/Wiring-Kit)
+* [Battery](https://github.com/Meldexun/BetterDiving/wiki/Battery)
+* [Power Cell](https://github.com/Meldexun/BetterDiving/wiki/Power-Cell)
+* [Creepvine Seed Cluster](https://github.com/Meldexun/BetterDiving/wiki/Creepvine-Seed-Cluster)
+* [Lubricant](https://github.com/Meldexun/BetterDiving/wiki/Lubricant)
+* [Silicone Rubber](https://github.com/Meldexun/BetterDiving/wiki/Silicone-Rubber)
+* [Fiber Mesh](https://github.com/Meldexun/BetterDiving/wiki/Fiber-Mesh)
