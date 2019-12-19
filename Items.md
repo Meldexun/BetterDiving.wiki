@@ -1,3 +1,4 @@
+Armor
 * [Diving Mask](https://github.com/Meldexun/BetterDiving/wiki/Diving-Mask)
 * [Standard O<sub>2</sub> Tank](https://github.com/Meldexun/BetterDiving/wiki/Standard-O2-Tank)
 * [Wetsuit Leggings](https://github.com/Meldexun/BetterDiving/wiki/Wetsuit-Leggings)
@@ -10,3 +11,6 @@
 * [Reinforced O<sub>2</sub> Tank](https://github.com/Meldexun/BetterDiving/wiki/Reinforced-O2-Tank)
 * [Reinforced Wetsuit Leggings](https://github.com/Meldexun/BetterDiving/wiki/Reinforced-Wetsuit-Leggings)
 * [Reinforced Fins](https://github.com/Meldexun/BetterDiving/wiki/Reinforced-Fins)
+
+Ingriedients
+* [Titanium](https://github.com/Meldexun/BetterDiving/wiki/Titanium)
