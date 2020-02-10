@@ -1,5 +1,6 @@
 # Movement
 No automatic sinking.
+
 You swim in the direction you are looking instead of just straight forward. So if you look upwards you will swim upwards.
 Swimming at the surface doubles swimspeed bonuses and penalities.
 Swimspeed minimum at 1 / 3 of base swimspeed and maximum of 4 / 3 of base swimspeed (depth strider enchantment counts toward the base swimspeed -> increases the limits)
