@@ -8,4 +8,4 @@ Oxygen is automatically produced within vehicles naturally, as long as they have
 
 The HUD indicator for the player's oxygen supply is located on the bottom left of the screen. The player has a base reserve of 45 units of oxygen, which can be increased by equipping O2 tanks.
 
-The depth to which the player dives affects the rate of oxygen consumption. When diving, the player consumes one unit per second plus one unit more for every 32m under the surface. This can be counteracted completely by equipping a Rebreather, which will cancel out all depth debuffs. 
+The depth to which the player dives affects the rate of oxygen consumption. When diving, the player consumes one unit per second plus one additional unit for every 32m under the surface. This can be counteracted completely by equipping a Rebreather, which will cancel out all depth debuffs. 
