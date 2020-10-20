@@ -1,2 +1,2 @@
 ### Lead
-Dropped by [SandstoneOutcrop](https://github.com/Meldexun/BetterDiving/wiki/Sandstone-Outcrop)
+Dropped by [Sandstone Outcrop](https://github.com/Meldexun/BetterDiving/wiki/Sandstone-Outcrop)
