@@ -22,6 +22,7 @@
 * [Wiring Kit](https://github.com/Meldexun/BetterDiving/wiki/Wiring-Kit)
 * [Battery](https://github.com/Meldexun/BetterDiving/wiki/Battery)
 * [Power Cell](https://github.com/Meldexun/BetterDiving/wiki/Power-Cell)
+* [Creepvine Sample](https://github.com/Meldexun/BetterDiving/wiki/Creepvine-Sample)
 * [Creepvine Seed Cluster](https://github.com/Meldexun/BetterDiving/wiki/Creepvine-Seed-Cluster)
 * [Lubricant](https://github.com/Meldexun/BetterDiving/wiki/Lubricant)
 * [Silicone Rubber](https://github.com/Meldexun/BetterDiving/wiki/Silicone-Rubber)
